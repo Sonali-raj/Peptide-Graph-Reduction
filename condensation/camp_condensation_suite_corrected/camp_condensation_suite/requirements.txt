@@ -1,0 +1,10 @@
+torch>=2.1
+torch-geometric>=2.5
+ogb>=1.3.6
+numpy
+scipy
+scikit-learn
+tqdm
+rdkit
+transformers
+sentencepiece
