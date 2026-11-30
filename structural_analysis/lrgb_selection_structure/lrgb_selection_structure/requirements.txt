@@ -1,0 +1,3 @@
+numpy>=1.24
+scipy>=1.10
+# Reuse existing CUDA-enabled Torch in prott5-gine; do not replace it.

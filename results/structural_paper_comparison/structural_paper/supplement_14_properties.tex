@@ -1,0 +1,119 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{LRGB coarsening: 14 structural properties.}
+\label{tab:full-lrgb-coarsening}
+\begin{tabular}{lrrrrrr}
+\toprule
+Property & Original & UGC & SCAL-VN & NOPE & GW-KGC & GB-CGNN \\
+\midrule
+Nodes retained (\%) & 100.0000 & 49.9971 & 50.4301 & 50.0031 & 50.1640 & 7.5988 \\
+Edges retained (\%) & 100.0000 & 94.0633 & 50.1629 & 50.8766 & 56.6177 & 7.4648 \\
+Mean degree & 2.0325 & 3.7448 & 2.0115 & 2.0639 & 2.2776 & 1.9610 \\
+Mean cycle rank & 3.7751 & 70.6146 & 2.0025 & 3.7573 & 12.3903 & 1.0033 \\
+Degree-distribution TVD & --- & 0.4257 & 0.1932 & 0.2206 & 0.1519 & 0.3205 \\
+Mean-scaled degree $W_1$ & --- & 0.2314 & 0.1067 & 0.1229 & 0.2166 & 0.1973 \\
+Distance Spearman $\uparrow$ & --- & 0.1040 & 0.9833 & 0.9789 & 0.3743 & 0.9095 \\
+Spectrum $W_1$ & --- & 0.1639 & 0.0462 & 0.0362 & 0.0437 & 0.0812 \\
+RWSE$_{20}$ MAE & --- & 0.1217 & 0.0696 & 0.0624 & 0.0823 & 0.1134 \\
+Common-count REE & --- & 0.8287 & 0.0989 & 0.0909 & 0.2485 & 0.6079 \\
+Top-100 REE & --- & 0.4022 & 0.3844 & 0.3773 & 0.4085 & --- \\
+Hyperbolic error & --- & 2.1145 & 2.6120 & 3.0307 & 2.5297 & 6.1196 \\
+Relative reconstruction error & --- & 0.5779 & 0.8194 & 0.7665 & 0.7849 & 0.9985 \\
+Feature-energy $\epsilon$ & --- & 0.2448 & 0.3665 & 0.4752 & 0.3488 & 0.8763 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.99\textwidth}\footnotesize Means are reported; SD and metric-specific valid counts are in paired\_14\_properties.csv. Node/edge retention uses aggregate totals. GB-CGNN has 7.60\% node retention. Common-count REE uses the five-method per-graph eigenvalue count (mean 11.5597). Top-100 REE uses different eligible graph subsets (UGC: 2,883; SCAL-VN: 2,975; NOPE/GW-KGC: 2,931; GB-CGNN: 0); do not rank it as a matched-cohort comparison. NOPE HE is defined for 10,771 graphs. The REE comparison set/count must accompany any cross-method claim. Undefined or unreported original comparisons are shown as dashes.\end{minipage}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{LRGB selection: 14 structural properties.}
+\label{tab:full-lrgb-selection}
+\begin{tabular}{lrrrrrr}
+\toprule
+Property & Original & Random & Degree & PageRank & k-core & Betweenness \\
+\midrule
+Nodes retained (\%) & 100.0000 & 50.1639 & 50.1639 & 50.1639 & 50.1639 & 50.1639 \\
+Edges retained (\%) & 100.0000 & 24.9785 & 40.8073 & 35.4928 & 45.1018 & 48.7752 \\
+Mean degree & 2.0325 & 1.0096 & 1.6655 & 1.4451 & 1.8077 & 1.9621 \\
+Mean cycle rank & 3.7751 & 0.0780 & 1.3942 & 0.0062 & 3.3474 & 0.2586 \\
+Degree-distribution TVD & --- & 0.4556 & 0.2220 & 0.3249 & 0.3254 & 0.3528 \\
+Mean-scaled degree $W_1$ & --- & 0.3913 & 0.2496 & 0.2286 & 0.2349 & 0.1943 \\
+Distance Spearman $\uparrow$ & --- & 0.9973 & 0.9970 & 0.9999 & 0.9947 & 0.9999 \\
+Spectrum $W_1$ & --- & 0.3343 & 0.1333 & 0.1622 & 0.1039 & 0.0482 \\
+RWSE$_{20}$ MAE & --- & 0.3533 & 0.2164 & 0.3353 & 0.1517 & 0.0627 \\
+Common-count REE & --- & 0.7590 & 0.5780 & 0.6356 & 0.5356 & 0.4877 \\
+Top-100 REE & --- & 0.7072 & 0.5056 & 0.5675 & 0.4371 & 0.3968 \\
+Hyperbolic error & --- & 2.9563 & 2.0270 & 2.2513 & 1.9616 & 1.5892 \\
+Relative reconstruction error & --- & 0.6995 & 0.4836 & 0.5139 & 0.4583 & 0.4053 \\
+Feature-energy $\epsilon$ & --- & 0.5025 & 0.3204 & 0.3811 & 0.3025 & 0.2230 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.99\textwidth}\footnotesize Means are reported; SD and metric-specific valid counts are in paired\_14\_properties.csv. Node/edge retention uses aggregate totals. Matched top-100 uses 2,931 graphs per method; all other valid counts remain metric specific. The REE comparison set/count must accompany any cross-method claim. Undefined or unreported original comparisons are shown as dashes.\end{minipage}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{CAMP coarsening: 14 structural properties.}
+\label{tab:full-camp-coarsening}
+\begin{tabular}{lrrrrr}
+\toprule
+Property & Original & SCAL-VN & NOPE & GB-CGNN & GW-KGC \\
+\midrule
+Nodes retained (\%) & 100.0000 & 50.1417 & 49.9982 & 50.0461 & 50.0461 \\
+Edges retained (\%) & 100.0000 & 50.1175 & 50.8858 & 50.3040 & 57.1908 \\
+Mean degree & 2.0361 & 2.0347 & 2.0721 & 2.0462 & 2.3258 \\
+Mean cycle rank & 11.0644 & 5.9100 & 11.0512 & 7.4950 & 46.4394 \\
+Degree-distribution TVD & --- & 0.2058 & 0.2063 & 0.0455 & 0.1445 \\
+Mean-scaled degree $W_1$ & --- & 0.1056 & 0.1145 & 0.0292 & 0.2517 \\
+Distance Spearman $\uparrow$ & --- & 0.9986 & 0.9987 & 0.9970 & 0.0925 \\
+Spectrum $W_1$ & --- & 0.0373 & 0.0231 & 0.0279 & 0.0340 \\
+RWSE$_{20}$ MAE & --- & 0.0689 & 0.0592 & 0.0605 & 0.0905 \\
+Common-count REE & --- & 0.1819 & 0.1722 & 0.1691 & 0.2739 \\
+Top-100 REE & --- & 0.1819 & 0.1722 & 0.1691 & 0.2739 \\
+Hyperbolic error & --- & 2.5632 & 2.9488 & 2.5730 & 2.4667 \\
+Relative reconstruction error & --- & 0.8233 & 0.7761 & 0.8173 & 0.7670 \\
+Feature-energy $\epsilon$ & --- & 0.3560 & 0.4591 & 0.3644 & 0.3407 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.99\textwidth}\footnotesize Means are reported; SD and metric-specific valid counts are in paired\_14\_properties.csv. Node/edge retention uses aggregate totals. The REE comparison set/count must accompany any cross-method claim. Undefined or unreported original comparisons are shown as dashes.\end{minipage}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{CAMP selection: 14 structural properties.}
+\label{tab:full-camp-selection}
+\begin{tabular}{lrrrrrr}
+\toprule
+Property & Original & Random & Degree & PageRank & k-core & Betweenness \\
+\midrule
+Nodes retained (\%) & 100.0000 & 50.0461 & 50.0461 & 50.0461 & 50.0461 & 50.0461 \\
+Edges retained (\%) & 100.0000 & 24.9994 & 40.2752 & 35.2395 & 46.5265 & 48.9996 \\
+Mean degree & 2.0361 & 1.0174 & 1.6389 & 1.4339 & 1.8898 & 1.9932 \\
+Mean cycle rank & 11.0644 & 0.2350 & 4.6431 & 0.0000 & 10.7006 & 0.1187 \\
+Degree-distribution TVD & --- & 0.4443 & 0.2178 & 0.3306 & 0.4338 & 0.3656 \\
+Mean-scaled degree $W_1$ & --- & 0.3698 & 0.2600 & 0.2214 & 0.2518 & 0.1921 \\
+Distance Spearman $\uparrow$ & --- & 0.9979 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+Spectrum $W_1$ & --- & 0.3285 & 0.1440 & 0.1615 & 0.0816 & 0.0423 \\
+RWSE$_{20}$ MAE & --- & 0.3493 & 0.2531 & 0.3423 & 0.1052 & 0.0540 \\
+Common-count REE & --- & 0.4755 & 0.2895 & 0.3682 & 0.2291 & 0.2072 \\
+Top-100 REE & --- & 0.4755 & 0.2895 & 0.3682 & 0.2291 & 0.2072 \\
+Hyperbolic error & --- & 2.9308 & 2.0196 & 2.2446 & 1.7630 & 1.5332 \\
+Relative reconstruction error & --- & 0.6995 & 0.4918 & 0.5187 & 0.4365 & 0.4046 \\
+Feature-energy $\epsilon$ & --- & 0.5003 & 0.3222 & 0.3832 & 0.2601 & 0.2097 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.99\textwidth}\footnotesize Means are reported; SD and metric-specific valid counts are in paired\_14\_properties.csv. Node/edge retention uses aggregate totals. The REE comparison set/count must accompany any cross-method claim. Undefined or unreported original comparisons are shown as dashes.\end{minipage}
+\end{table*}

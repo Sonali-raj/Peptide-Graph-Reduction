@@ -1,0 +1,3 @@
+numpy>=1.24
+scipy>=1.10
+# Reuse the existing Torch in prott5-gine. No PyG, RDKit, GPU or ProtT5 needed.

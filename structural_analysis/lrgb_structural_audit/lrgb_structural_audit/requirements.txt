@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+networkx>=3.2
+matplotlib>=3.7
+# Reuse the workstation's existing CPU-capable Torch. No CUDA/PyG is needed.
+# Do not replace the existing Torch installation just to run this audit.

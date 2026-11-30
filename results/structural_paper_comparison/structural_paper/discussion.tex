@@ -1,0 +1,72 @@
+\subsection{Structural Preservation}
+\label{sec:structural-preservation}
+
+We distinguish per-peptide structural preservation from preservation of the
+training corpus as a whole. Coarsening and node selection retain one reduced
+counterpart per source graph and are summarized using per-graph means, with
+standard deviations and valid counts supplied separately. The saved
+condensation implementations retain whole molecular topology blocks under
+an approximately 50\% corpus-level node budget. We therefore evaluate their
+disjoint unions separately and report the retained graph counts and
+finite-distance-pair coverage. The LRGB paired audits contain 10,772 source
+graphs, whereas the condensation audit contains 10,873; both CAMP analyses
+use 1,600 originals. LRGB GB-CGNN retains only 7.60\% of nodes and is treated
+as a separate-budget case rather than a matched-50\% baseline.
+
+\paragraph{Coarsening.}
+Different structural criteria favor different methods.
+Among the approximately half-size LRGB coarseners, NOPE has the smallest
+reported normalized-spectrum Wasserstein distance (0.0362) and RWSE20 MAE
+(0.0624), whereas SCAL-VN has the highest mapped-distance correlation
+(0.9833). GW-KGC has the smallest degree TVD in this budget group (0.1519),
+but a substantially lower distance correlation (0.3743). On CAMP, GB-CGNN
+has the lowest degree TVD among the four coarseners (0.0455), while NOPE
+has the lowest spectrum distance (0.0231) and RWSE20 MAE (0.0592).
+GW-KGC's mapped-distance correlation is 0.0925, compared with approximately
+0.997--0.999 for the other CAMP coarseners. These comparisons characterize
+different aspects of the saved topologies; they do not establish a universal
+structural ranking or predictive-performance ordering.
+
+The complementary LRGB signal and lift diagnostics favor UGC: its
+hyperbolic error, relative squared reconstruction error and feature-energy
+epsilon are respectively 2.1145, 0.5779 and 0.2448, the lowest reported
+values among the five saved coarseners. NOPE has the lowest common-count
+REE (0.0909), but that comparison uses a five-method per-graph eigenvalue
+budget with mean count 11.5597, limited by the small GB-CGNN graphs.
+This budget differs from the node-selection REE protocol and cannot be
+silently equated with it. LRGB coarsening top-100 REE is reported on
+different eligible graph subsets across methods and is not used to
+declare a matched-cohort winner. NOPE hyperbolic error is defined for
+10,771 of the 10,772 source graphs.
+
+\paragraph{Node selection.}
+At approximately 50\% node retention, degree selection has the lowest
+degree-distribution TVD among the five selection strategies on both LRGB
+(0.2220) and CAMP (0.2178). Betweenness selection instead has the lowest
+normalized-spectrum distance and RWSE20 MAE: respectively 0.0482 and 0.0627
+on LRGB, and 0.0423 and 0.0540 on CAMP. Cycle preservation shows another
+trade-off. The mean cycle rank under k-core selection is 3.3474 on LRGB
+and 10.7006 on CAMP, compared with original values of 3.7751 and 11.0644.
+Betweenness selection has much lower mean cycle ranks of 0.2586 and 0.1188.
+Random selection retains approximately one quarter of the original edges
+and has the largest spectrum and RWSE errors among these selection
+strategies. Near-unit mapped-distance correlations are conditional on the
+evaluated mutually reachable pairs and do not establish full connectivity
+or cycle preservation.
+
+\paragraph{Condensation corpus.}
+Small corpus-distribution distances are expected when entire molecular
+topology blocks are retained rather than contracted. MIRAGE has the lowest
+reported native-union normalized-spectrum distance among the four saved
+implementations on both datasets: 0.000215 on LRGB and 0.000216 on CAMP.
+The largest-100 eigenvalue diagnostic gives a different ordering: DosCond
+and KiDD tie for the lowest global REE on LRGB (0.00745), whereas SGDC has
+the lowest value on CAMP (0.00115). DosCond and KiDD have identical reported
+structural summaries, which does not imply identical learned inputs or
+prediction behavior. Retained-pair distance correlations equal one and
+retained-node RWSE errors equal zero by unchanged-block construction, but
+finite-pair coverage is only 49.78--50.59\% on LRGB and 49.88--50.33\% on
+CAMP. The all-original-node, zero-padded RWSE errors remain nonzero.
+Consequently, these conditional statistics must be interpreted alongside
+coverage and the zero-padded deletion diagnostics. Union-level numbers are
+not directly ranked against mean per-peptide errors.

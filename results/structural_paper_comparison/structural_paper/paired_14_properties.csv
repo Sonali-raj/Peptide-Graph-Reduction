@@ -1,0 +1,323 @@
+dataset,paradigm,method,metric,mean,sd,valid_graphs,source
+LRGB,Coarsening,Original,Nodes retained (%),100.0,,,LRGB_coarsening_retention.csv
+LRGB,Coarsening,UGC,Nodes retained (%),49.99710133430159,,,LRGB_coarsening_retention.csv
+LRGB,Coarsening,SCAL-VN,Nodes retained (%),50.43013147737363,,,LRGB_coarsening_retention.csv
+LRGB,Coarsening,NOPE,Nodes retained (%),50.003142763862485,,,LRGB_coarsening_retention.csv
+LRGB,Coarsening,GW-KGC,Nodes retained (%),50.164003453989025,,,LRGB_coarsening_retention.csv
+LRGB,Coarsening,GB-CGNN,Nodes retained (%),7.59883687224817,,,LRGB_coarsening_retention.csv
+LRGB,Coarsening,Original,Edges retained (%),100.0,,,LRGB_coarsening_retention.csv
+LRGB,Coarsening,UGC,Edges retained (%),94.06333734961426,,,LRGB_coarsening_retention.csv
+LRGB,Coarsening,SCAL-VN,Edges retained (%),50.162869183136415,,,LRGB_coarsening_retention.csv
+LRGB,Coarsening,NOPE,Edges retained (%),50.87656829775627,,,LRGB_coarsening_retention.csv
+LRGB,Coarsening,GW-KGC,Edges retained (%),56.61769201719208,,,LRGB_coarsening_retention.csv
+LRGB,Coarsening,GB-CGNN,Edges retained (%),7.46482756967048,,,LRGB_coarsening_retention.csv
+LRGB,Coarsening,Original,Mean degree,2.03251,0.0418124,10772.0,LRGB_coarsening_comparison_table.csv
+LRGB,Coarsening,UGC,Mean degree,3.74477,0.259872,10772.0,LRGB_coarsening_comparison_table.csv
+LRGB,Coarsening,SCAL-VN,Mean degree,2.01151,0.0612048,10772.0,LRGB_coarsening_comparison_table.csv
+LRGB,Coarsening,NOPE,Mean degree,2.06386,0.0826526,10772.0,LRGB_coarsening_comparison_table.csv
+LRGB,Coarsening,GW-KGC,Mean degree,2.27762,0.105773,10772.0,LRGB_coarsening_comparison_table.csv
+LRGB,Coarsening,GB-CGNN,Mean degree,1.96101,0.208827,10772.0,LRGB_coarsening_comparison_table.csv
+LRGB,Coarsening,Original,Mean cycle rank,3.77506,3.06323,10772.0,LRGB_coarsening_comparison_table.csv
+LRGB,Coarsening,UGC,Mean cycle rank,70.6146,42.661,10772.0,LRGB_coarsening_comparison_table.csv
+LRGB,Coarsening,SCAL-VN,Mean cycle rank,2.00251,1.95168,10772.0,LRGB_coarsening_comparison_table.csv
+LRGB,Coarsening,NOPE,Mean cycle rank,3.75733,3.05825,10772.0,LRGB_coarsening_comparison_table.csv
+LRGB,Coarsening,GW-KGC,Mean cycle rank,12.3903,7.76062,10772.0,LRGB_coarsening_comparison_table.csv
+LRGB,Coarsening,GB-CGNN,Mean cycle rank,1.00334,1.2114,10772.0,LRGB_coarsening_comparison_table.csv
+LRGB,Coarsening,Original,Degree-distribution TVD,,,,not reported for Original
+LRGB,Coarsening,UGC,Degree-distribution TVD,0.4256668527769554,0.0497979919585466,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,SCAL-VN,Degree-distribution TVD,0.1931537275751068,0.0609896125001217,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,NOPE,Degree-distribution TVD,0.2205611986896575,0.0624605328458834,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,GW-KGC,Degree-distribution TVD,0.1519055776199535,0.065258936195038,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,GB-CGNN,Degree-distribution TVD,0.3205344965379331,0.125482144320194,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,Original,Mean-scaled degree Wasserstein,,,,not reported for Original
+LRGB,Coarsening,UGC,Mean-scaled degree Wasserstein,0.2313745147933482,0.0353053366482939,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,SCAL-VN,Mean-scaled degree Wasserstein,0.1067079106017205,0.0303376899623378,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,NOPE,Mean-scaled degree Wasserstein,0.1228545021706708,0.0308297105271217,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,GW-KGC,Mean-scaled degree Wasserstein,0.2165597598665461,0.0457569970270961,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,GB-CGNN,Mean-scaled degree Wasserstein,0.1972657902036475,0.0578746430530249,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,Original,Mapped-distance Spearman,,,,not reported for Original
+LRGB,Coarsening,UGC,Mapped-distance Spearman,0.1040043678964156,0.1047376397938755,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,SCAL-VN,Mapped-distance Spearman,0.9833437060695012,0.020127914829178,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,NOPE,Mapped-distance Spearman,0.978874618069524,0.0274994103644466,10771.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,GW-KGC,Mapped-distance Spearman,0.3742982160022535,0.2288781310260778,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,GB-CGNN,Mapped-distance Spearman,0.9094961129821554,0.0768387513711146,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,Original,Normalized-Laplacian spectrum Wasserstein,,,,not reported for Original
+LRGB,Coarsening,UGC,Normalized-Laplacian spectrum Wasserstein,0.1639078204545022,0.0150827411643109,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,SCAL-VN,Normalized-Laplacian spectrum Wasserstein,0.0461744095444712,0.0135958560276814,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,NOPE,Normalized-Laplacian spectrum Wasserstein,0.0362405019494374,0.016962519862922,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,GW-KGC,Normalized-Laplacian spectrum Wasserstein,0.0436511355985458,0.0152910140693691,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,GB-CGNN,Normalized-Laplacian spectrum Wasserstein,0.081230076681871,0.0278529663356712,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,Original,RWSE MAE step 20,,,,not reported for Original
+LRGB,Coarsening,UGC,RWSE MAE step 20,0.1217488150801307,0.0161583892327438,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,SCAL-VN,RWSE MAE step 20,0.0696169854209003,0.0087050323170252,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,NOPE,RWSE MAE step 20,0.0623553734720171,0.0113783051735256,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,GW-KGC,RWSE MAE step 20,0.0822968807017254,0.0101591158992082,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,GB-CGNN,RWSE MAE step 20,0.1133968828925424,0.0555501693359219,10772.0,LRGB_coarsening_summary_distortion.csv
+LRGB,Coarsening,Original,Common-count REE,,,0.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,UGC,Common-count REE,0.8287308547212137,0.2308503005256968,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,SCAL-VN,Common-count REE,0.0988813518043638,0.0327528313111184,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,NOPE,Common-count REE,0.0908814511345511,0.0387987046691625,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,GW-KGC,Common-count REE,0.2485146196601749,0.0848564502524006,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,GB-CGNN,Common-count REE,0.6078694876649565,0.0365382751250685,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,Original,Top-100 REE (method-specific eligible graphs),,,0.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,UGC,Top-100 REE (method-specific eligible graphs),0.4021522294106266,0.0278139726929002,2883.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,SCAL-VN,Top-100 REE (method-specific eligible graphs),0.3843936063318619,0.0813237429765178,2975.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,NOPE,Top-100 REE (method-specific eligible graphs),0.3773442543634542,0.0800305767850861,2931.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,GW-KGC,Top-100 REE (method-specific eligible graphs),0.4085165876043153,0.0639948408362039,2931.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,GB-CGNN,Top-100 REE (method-specific eligible graphs),,,0.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,Original,Hyperbolic error,,,0.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,UGC,Hyperbolic error,2.11448389752136,0.1403402075350405,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,SCAL-VN,Hyperbolic error,2.6119853649758578,0.1315369998867225,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,NOPE,Hyperbolic error,3.030664751736359,0.1707950360697118,10771.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,GW-KGC,Hyperbolic error,2.5296989687924243,0.141992651008428,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,GB-CGNN,Hyperbolic error,6.119648298664091,0.7168748648616854,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,Original,Relative reconstruction error,,,0.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,UGC,Relative reconstruction error,0.5779098048068058,0.0262982485850053,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,SCAL-VN,Relative reconstruction error,0.8193796355260152,0.0295771223230283,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,NOPE,Relative reconstruction error,0.7664527518990908,0.0325928836168416,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,GW-KGC,Relative reconstruction error,0.7848886230856129,0.0202391514259387,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,GB-CGNN,Relative reconstruction error,0.998497659949744,0.0018820659078585,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,Original,Feature-energy epsilon,,,0.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,UGC,Feature-energy epsilon,0.2448288429119491,0.0384873333155901,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,SCAL-VN,Feature-energy epsilon,0.3664865987525058,0.0303054303798878,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,NOPE,Feature-energy epsilon,0.4751503327481591,0.030690777047954,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,GW-KGC,Feature-energy epsilon,0.348845389695554,0.0319144674343075,10772.0,LRGB_spectral_summary.csv
+LRGB,Coarsening,GB-CGNN,Feature-energy epsilon,0.8763080361875163,0.0499399337887725,10772.0,LRGB_spectral_summary.csv
+LRGB,Selection,Original,Nodes retained (%),100.0,,,comparison_table_1.csv
+LRGB,Selection,Random,Nodes retained (%),50.163942429448,,,comparison_table_1.csv
+LRGB,Selection,Degree,Nodes retained (%),50.163942429448,,,comparison_table_1.csv
+LRGB,Selection,PageRank,Nodes retained (%),50.163942429448,,,comparison_table_1.csv
+LRGB,Selection,k-core,Nodes retained (%),50.163942429448,,,comparison_table_1.csv
+LRGB,Selection,Betweenness,Nodes retained (%),50.163942429448,,,comparison_table_1.csv
+LRGB,Selection,Original,Edges retained (%),100.0,,,comparison_table_1.csv
+LRGB,Selection,Random,Edges retained (%),24.978509899832755,,,comparison_table_1.csv
+LRGB,Selection,Degree,Edges retained (%),40.80727246569676,,,comparison_table_1.csv
+LRGB,Selection,PageRank,Edges retained (%),35.492833636053014,,,comparison_table_1.csv
+LRGB,Selection,k-core,Edges retained (%),45.10175577415313,,,comparison_table_1.csv
+LRGB,Selection,Betweenness,Edges retained (%),48.77521415169553,,,comparison_table_1.csv
+LRGB,Selection,Original,Mean degree,2.032508,0.041812,10772.0,comparison_table_1.csv
+LRGB,Selection,Random,Mean degree,1.009594,0.131572,10772.0,comparison_table_1.csv
+LRGB,Selection,Degree,Mean degree,1.665532,0.072216,10772.0,comparison_table_1.csv
+LRGB,Selection,PageRank,Mean degree,1.445127,0.095089,10772.0,comparison_table_1.csv
+LRGB,Selection,k-core,Mean degree,1.807679,0.183941,10772.0,comparison_table_1.csv
+LRGB,Selection,Betweenness,Mean degree,1.962138,0.045967,10772.0,comparison_table_1.csv
+LRGB,Selection,Original,Mean cycle rank,3.775065,3.063234,10772.0,comparison_table_1.csv
+LRGB,Selection,Random,Mean cycle rank,0.07798,0.284599,10772.0,comparison_table_1.csv
+LRGB,Selection,Degree,Mean cycle rank,1.39417,1.327337,10772.0,comparison_table_1.csv
+LRGB,Selection,PageRank,Mean cycle rank,0.00622,0.087558,10772.0,comparison_table_1.csv
+LRGB,Selection,k-core,Mean cycle rank,3.347382,2.516564,10772.0,comparison_table_1.csv
+LRGB,Selection,Betweenness,Mean cycle rank,0.258633,0.795425,10772.0,comparison_table_1.csv
+LRGB,Selection,Original,Degree-distribution TVD,,,,comparison_table_1.csv
+LRGB,Selection,Random,Degree-distribution TVD,0.455558,0.070475,10772.0,comparison_table_1.csv
+LRGB,Selection,Degree,Degree-distribution TVD,0.222048,0.041589,10772.0,comparison_table_1.csv
+LRGB,Selection,PageRank,Degree-distribution TVD,0.324864,0.040988,10772.0,comparison_table_1.csv
+LRGB,Selection,k-core,Degree-distribution TVD,0.32539,0.107474,10772.0,comparison_table_1.csv
+LRGB,Selection,Betweenness,Degree-distribution TVD,0.352755,0.087484,10772.0,comparison_table_1.csv
+LRGB,Selection,Original,Mean-scaled degree Wasserstein,,,,comparison_table_1.csv
+LRGB,Selection,Random,Mean-scaled degree Wasserstein,0.391258,0.091245,10772.0,comparison_table_1.csv
+LRGB,Selection,Degree,Mean-scaled degree Wasserstein,0.249639,0.032104,10772.0,comparison_table_1.csv
+LRGB,Selection,PageRank,Mean-scaled degree Wasserstein,0.228554,0.018909,10772.0,comparison_table_1.csv
+LRGB,Selection,k-core,Mean-scaled degree Wasserstein,0.234904,0.038092,10772.0,comparison_table_1.csv
+LRGB,Selection,Betweenness,Mean-scaled degree Wasserstein,0.194293,0.035797,10772.0,comparison_table_1.csv
+LRGB,Selection,Original,Mapped-distance Spearman,,,,comparison_table_1.csv
+LRGB,Selection,Random,Mapped-distance Spearman,0.997255,0.005802,10732.0,comparison_table_1.csv
+LRGB,Selection,Degree,Mapped-distance Spearman,0.99699,0.020016,10772.0,comparison_table_1.csv
+LRGB,Selection,PageRank,Mapped-distance Spearman,0.99992,0.001393,10769.0,comparison_table_1.csv
+LRGB,Selection,k-core,Mapped-distance Spearman,0.994709,0.028647,10772.0,comparison_table_1.csv
+LRGB,Selection,Betweenness,Mapped-distance Spearman,0.999889,0.002337,10772.0,comparison_table_1.csv
+LRGB,Selection,Original,Normalized-Laplacian spectrum Wasserstein,,,,comparison_table_1.csv
+LRGB,Selection,Random,Normalized-Laplacian spectrum Wasserstein,0.334302,0.061762,10772.0,comparison_table_1.csv
+LRGB,Selection,Degree,Normalized-Laplacian spectrum Wasserstein,0.133254,0.025666,10772.0,comparison_table_1.csv
+LRGB,Selection,PageRank,Normalized-Laplacian spectrum Wasserstein,0.162205,0.029857,10772.0,comparison_table_1.csv
+LRGB,Selection,k-core,Normalized-Laplacian spectrum Wasserstein,0.103891,0.045714,10772.0,comparison_table_1.csv
+LRGB,Selection,Betweenness,Normalized-Laplacian spectrum Wasserstein,0.048218,0.013313,10772.0,comparison_table_1.csv
+LRGB,Selection,Original,RWSE MAE step 20,,,,comparison_table_1.csv
+LRGB,Selection,Random,RWSE MAE step 20,0.353319,0.060862,10772.0,comparison_table_1.csv
+LRGB,Selection,Degree,RWSE MAE step 20,0.216397,0.046658,10772.0,comparison_table_1.csv
+LRGB,Selection,PageRank,RWSE MAE step 20,0.335265,0.069535,10772.0,comparison_table_1.csv
+LRGB,Selection,k-core,RWSE MAE step 20,0.151669,0.083987,10772.0,comparison_table_1.csv
+LRGB,Selection,Betweenness,RWSE MAE step 20,0.062723,0.012497,10772.0,comparison_table_1.csv
+LRGB,Selection,Original,Common-count REE,,,,comparison_table_1.csv
+LRGB,Selection,Random,Common-count REE,0.758958,0.055519,10772.0,comparison_table_1.csv
+LRGB,Selection,Degree,Common-count REE,0.577971,0.063678,10772.0,comparison_table_1.csv
+LRGB,Selection,PageRank,Common-count REE,0.635615,0.061085,10772.0,comparison_table_1.csv
+LRGB,Selection,k-core,Common-count REE,0.535613,0.091152,10772.0,comparison_table_1.csv
+LRGB,Selection,Betweenness,Common-count REE,0.487669,0.069363,10772.0,comparison_table_1.csv
+LRGB,Selection,Original,Top-100 REE (matched graphs in supplied audit),,,,comparison_table_1.csv
+LRGB,Selection,Random,Top-100 REE (matched graphs in supplied audit),0.707175,0.06496,2931.0,comparison_table_1.csv
+LRGB,Selection,Degree,Top-100 REE (matched graphs in supplied audit),0.505577,0.079148,2931.0,comparison_table_1.csv
+LRGB,Selection,PageRank,Top-100 REE (matched graphs in supplied audit),0.567514,0.073652,2931.0,comparison_table_1.csv
+LRGB,Selection,k-core,Top-100 REE (matched graphs in supplied audit),0.43711,0.099711,2931.0,comparison_table_1.csv
+LRGB,Selection,Betweenness,Top-100 REE (matched graphs in supplied audit),0.396834,0.077272,2931.0,comparison_table_1.csv
+LRGB,Selection,Original,Hyperbolic error,,,,comparison_table_1.csv
+LRGB,Selection,Random,Hyperbolic error,2.956253,0.257604,10769.0,comparison_table_1.csv
+LRGB,Selection,Degree,Hyperbolic error,2.026951,0.144536,10772.0,comparison_table_1.csv
+LRGB,Selection,PageRank,Hyperbolic error,2.251268,0.204649,10772.0,comparison_table_1.csv
+LRGB,Selection,k-core,Hyperbolic error,1.961593,0.236272,10772.0,comparison_table_1.csv
+LRGB,Selection,Betweenness,Hyperbolic error,1.589184,0.126528,10772.0,comparison_table_1.csv
+LRGB,Selection,Original,Relative reconstruction error,,,,comparison_table_1.csv
+LRGB,Selection,Random,Relative reconstruction error,0.699519,0.039077,10772.0,comparison_table_1.csv
+LRGB,Selection,Degree,Relative reconstruction error,0.483577,0.027621,10772.0,comparison_table_1.csv
+LRGB,Selection,PageRank,Relative reconstruction error,0.513919,0.032574,10772.0,comparison_table_1.csv
+LRGB,Selection,k-core,Relative reconstruction error,0.458321,0.035945,10772.0,comparison_table_1.csv
+LRGB,Selection,Betweenness,Relative reconstruction error,0.405291,0.015209,10772.0,comparison_table_1.csv
+LRGB,Selection,Original,Feature-energy epsilon,,,,comparison_table_1.csv
+LRGB,Selection,Random,Feature-energy epsilon,0.502462,0.047564,10772.0,comparison_table_1.csv
+LRGB,Selection,Degree,Feature-energy epsilon,0.320403,0.029016,10772.0,comparison_table_1.csv
+LRGB,Selection,PageRank,Feature-energy epsilon,0.381082,0.036988,10772.0,comparison_table_1.csv
+LRGB,Selection,k-core,Feature-energy epsilon,0.30251,0.049203,10772.0,comparison_table_1.csv
+LRGB,Selection,Betweenness,Feature-energy epsilon,0.223035,0.026018,10772.0,comparison_table_1.csv
+CAMP,Coarsening,Original,Nodes retained (%),100.0,,,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Nodes retained (%),50.1417,,,comparison_table.csv
+CAMP,Coarsening,NOPE,Nodes retained (%),49.9982,,,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Nodes retained (%),50.0461,,,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Nodes retained (%),50.0461,,,comparison_table.csv
+CAMP,Coarsening,Original,Edges retained (%),100.0,,,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Edges retained (%),50.1175,,,comparison_table.csv
+CAMP,Coarsening,NOPE,Edges retained (%),50.8858,,,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Edges retained (%),50.304,,,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Edges retained (%),57.1908,,,comparison_table.csv
+CAMP,Coarsening,Original,Mean degree,2.036093,0.016809,1600.0,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Mean degree,2.034718,0.022807,1600.0,comparison_table.csv
+CAMP,Coarsening,NOPE,Mean degree,2.072086,0.033527,1600.0,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Mean degree,2.046232,0.025754,1600.0,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Mean degree,2.325786,0.039179,1600.0,comparison_table.csv
+CAMP,Coarsening,Original,Mean cycle rank,11.064375,5.467425,1600.0,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Mean cycle rank,5.91,3.510969,1600.0,comparison_table.csv
+CAMP,Coarsening,NOPE,Mean cycle rank,11.05125,5.457896,1600.0,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Mean cycle rank,7.495,4.07814,1600.0,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Mean cycle rank,46.439375,12.92348,1600.0,comparison_table.csv
+CAMP,Coarsening,Original,Degree-distribution TVD,,,,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Degree-distribution TVD,0.205776,0.036866,1600.0,comparison_table.csv
+CAMP,Coarsening,NOPE,Degree-distribution TVD,0.206283,0.033,1600.0,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Degree-distribution TVD,0.045459,0.030185,1600.0,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Degree-distribution TVD,0.144483,0.035722,1600.0,comparison_table.csv
+CAMP,Coarsening,Original,Mean-scaled degree Wasserstein,,,,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Mean-scaled degree Wasserstein,0.105565,0.017825,1600.0,comparison_table.csv
+CAMP,Coarsening,NOPE,Mean-scaled degree Wasserstein,0.11455,0.017325,1600.0,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Mean-scaled degree Wasserstein,0.029179,0.014536,1600.0,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Mean-scaled degree Wasserstein,0.251697,0.020071,1600.0,comparison_table.csv
+CAMP,Coarsening,Original,Mapped-distance Spearman,,,,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Mapped-distance Spearman,0.998641,0.000729,1600.0,comparison_table.csv
+CAMP,Coarsening,NOPE,Mapped-distance Spearman,0.998696,0.0008,1600.0,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Mapped-distance Spearman,0.996982,0.001856,1600.0,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Mapped-distance Spearman,0.092452,0.059329,1600.0,comparison_table.csv
+CAMP,Coarsening,Original,Normalized-Laplacian spectrum Wasserstein,,,,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Normalized-Laplacian spectrum Wasserstein,0.037262,0.006254,1600.0,comparison_table.csv
+CAMP,Coarsening,NOPE,Normalized-Laplacian spectrum Wasserstein,0.023081,0.005646,1600.0,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Normalized-Laplacian spectrum Wasserstein,0.027946,0.005976,1600.0,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Normalized-Laplacian spectrum Wasserstein,0.033972,0.005298,1600.0,comparison_table.csv
+CAMP,Coarsening,Original,RWSE MAE step 20,,,,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,RWSE MAE step 20,0.068898,0.003082,1600.0,comparison_table.csv
+CAMP,Coarsening,NOPE,RWSE MAE step 20,0.059185,0.00275,1600.0,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,RWSE MAE step 20,0.060517,0.0031,1600.0,comparison_table.csv
+CAMP,Coarsening,GW-KGC,RWSE MAE step 20,0.09054,0.004348,1600.0,comparison_table.csv
+CAMP,Coarsening,Original,Common-count REE,,,,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Common-count REE,0.181924,0.048505,1600.0,comparison_table.csv
+CAMP,Coarsening,NOPE,Common-count REE,0.172245,0.049504,1600.0,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Common-count REE,0.169148,0.054315,1600.0,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Common-count REE,0.273895,0.026514,1600.0,comparison_table.csv
+CAMP,Coarsening,Original,Top-100 REE (matched graphs in supplied audit),,,,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Top-100 REE (matched graphs in supplied audit),0.181924,0.048505,1600.0,comparison_table.csv
+CAMP,Coarsening,NOPE,Top-100 REE (matched graphs in supplied audit),0.172245,0.049504,1600.0,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Top-100 REE (matched graphs in supplied audit),0.169148,0.054315,1600.0,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Top-100 REE (matched graphs in supplied audit),0.273895,0.026514,1600.0,comparison_table.csv
+CAMP,Coarsening,Original,Hyperbolic error,,,,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Hyperbolic error,2.56324,0.044635,1600.0,comparison_table.csv
+CAMP,Coarsening,NOPE,Hyperbolic error,2.948764,0.098705,1600.0,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Hyperbolic error,2.573009,0.051603,1600.0,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Hyperbolic error,2.466652,0.052728,1600.0,comparison_table.csv
+CAMP,Coarsening,Original,Relative reconstruction error,,,,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Relative reconstruction error,0.823251,0.005187,1600.0,comparison_table.csv
+CAMP,Coarsening,NOPE,Relative reconstruction error,0.7761,0.01293,1600.0,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Relative reconstruction error,0.81725,0.010393,1600.0,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Relative reconstruction error,0.766992,0.007195,1600.0,comparison_table.csv
+CAMP,Coarsening,Original,Feature-energy epsilon,,,,comparison_table.csv
+CAMP,Coarsening,SCAL-VN,Feature-energy epsilon,0.356036,0.014531,1600.0,comparison_table.csv
+CAMP,Coarsening,NOPE,Feature-energy epsilon,0.459117,0.018238,1600.0,comparison_table.csv
+CAMP,Coarsening,GB-CGNN,Feature-energy epsilon,0.364424,0.012361,1600.0,comparison_table.csv
+CAMP,Coarsening,GW-KGC,Feature-energy epsilon,0.340708,0.013295,1600.0,comparison_table.csv
+CAMP,Selection,Original,Nodes retained (%),100.0,,,comparison_table_3.csv
+CAMP,Selection,Random,Nodes retained (%),50.04613573809304,,,comparison_table_3.csv
+CAMP,Selection,Degree,Nodes retained (%),50.04613573809304,,,comparison_table_3.csv
+CAMP,Selection,PageRank,Nodes retained (%),50.04613573809304,,,comparison_table_3.csv
+CAMP,Selection,k-core,Nodes retained (%),50.04613573809304,,,comparison_table_3.csv
+CAMP,Selection,Betweenness,Nodes retained (%),50.04613573809304,,,comparison_table_3.csv
+CAMP,Selection,Original,Edges retained (%),100.0,,,comparison_table_3.csv
+CAMP,Selection,Random,Edges retained (%),24.999419751653708,,,comparison_table_3.csv
+CAMP,Selection,Degree,Edges retained (%),40.275203501384304,,,comparison_table_3.csv
+CAMP,Selection,PageRank,Edges retained (%),35.23953204352415,,,comparison_table_3.csv
+CAMP,Selection,k-core,Edges retained (%),46.52652287560028,,,comparison_table_3.csv
+CAMP,Selection,Betweenness,Edges retained (%),48.99959658924496,,,comparison_table_3.csv
+CAMP,Selection,Original,Mean degree,2.036093,0.016809,1600.0,comparison_table_3.csv
+CAMP,Selection,Random,Mean degree,1.017435,0.054934,1600.0,comparison_table_3.csv
+CAMP,Selection,Degree,Mean degree,1.638884,0.033781,1600.0,comparison_table_3.csv
+CAMP,Selection,PageRank,Mean degree,1.433905,0.045338,1600.0,comparison_table_3.csv
+CAMP,Selection,k-core,Mean degree,1.889816,0.140904,1600.0,comparison_table_3.csv
+CAMP,Selection,Betweenness,Mean degree,1.993208,0.003288,1600.0,comparison_table_3.csv
+CAMP,Selection,Original,Mean cycle rank,11.064375,5.467425,1600.0,comparison_table_3.csv
+CAMP,Selection,Random,Mean cycle rank,0.235,0.492214,1600.0,comparison_table_3.csv
+CAMP,Selection,Degree,Mean cycle rank,4.643125,2.532936,1600.0,comparison_table_3.csv
+CAMP,Selection,PageRank,Mean cycle rank,0.0,0.0,1600.0,comparison_table_3.csv
+CAMP,Selection,k-core,Mean cycle rank,10.700625,4.826334,1600.0,comparison_table_3.csv
+CAMP,Selection,Betweenness,Mean cycle rank,0.11875,0.338598,1600.0,comparison_table_3.csv
+CAMP,Selection,Original,Degree-distribution TVD,,,,comparison_table_3.csv
+CAMP,Selection,Random,Degree-distribution TVD,0.444265,0.032334,1600.0,comparison_table_3.csv
+CAMP,Selection,Degree,Degree-distribution TVD,0.217754,0.015066,1600.0,comparison_table_3.csv
+CAMP,Selection,PageRank,Degree-distribution TVD,0.330589,0.015069,1600.0,comparison_table_3.csv
+CAMP,Selection,k-core,Degree-distribution TVD,0.433826,0.081097,1600.0,comparison_table_3.csv
+CAMP,Selection,Betweenness,Degree-distribution TVD,0.365644,0.057555,1600.0,comparison_table_3.csv
+CAMP,Selection,Original,Mean-scaled degree Wasserstein,,,,comparison_table_3.csv
+CAMP,Selection,Random,Mean-scaled degree Wasserstein,0.369753,0.037588,1600.0,comparison_table_3.csv
+CAMP,Selection,Degree,Mean-scaled degree Wasserstein,0.259986,0.014593,1600.0,comparison_table_3.csv
+CAMP,Selection,PageRank,Mean-scaled degree Wasserstein,0.22141,0.009941,1600.0,comparison_table_3.csv
+CAMP,Selection,k-core,Mean-scaled degree Wasserstein,0.251761,0.023042,1600.0,comparison_table_3.csv
+CAMP,Selection,Betweenness,Mean-scaled degree Wasserstein,0.192069,0.02629,1600.0,comparison_table_3.csv
+CAMP,Selection,Original,Mapped-distance Spearman,,,,comparison_table_3.csv
+CAMP,Selection,Random,Mapped-distance Spearman,0.997869,0.002158,1600.0,comparison_table_3.csv
+CAMP,Selection,Degree,Mapped-distance Spearman,1.0,2e-06,1600.0,comparison_table_3.csv
+CAMP,Selection,PageRank,Mapped-distance Spearman,1.0,0.0,1600.0,comparison_table_3.csv
+CAMP,Selection,k-core,Mapped-distance Spearman,1.0,0.0,1600.0,comparison_table_3.csv
+CAMP,Selection,Betweenness,Mapped-distance Spearman,1.0,0.0,1600.0,comparison_table_3.csv
+CAMP,Selection,Original,Normalized-Laplacian spectrum Wasserstein,,,,comparison_table_3.csv
+CAMP,Selection,Random,Normalized-Laplacian spectrum Wasserstein,0.328548,0.025866,1600.0,comparison_table_3.csv
+CAMP,Selection,Degree,Normalized-Laplacian spectrum Wasserstein,0.14397,0.013033,1600.0,comparison_table_3.csv
+CAMP,Selection,PageRank,Normalized-Laplacian spectrum Wasserstein,0.161484,0.015228,1600.0,comparison_table_3.csv
+CAMP,Selection,k-core,Normalized-Laplacian spectrum Wasserstein,0.081554,0.034058,1600.0,comparison_table_3.csv
+CAMP,Selection,Betweenness,Normalized-Laplacian spectrum Wasserstein,0.042293,0.005029,1600.0,comparison_table_3.csv
+CAMP,Selection,Original,RWSE MAE step 20,,,,comparison_table_3.csv
+CAMP,Selection,Random,RWSE MAE step 20,0.349324,0.027107,1600.0,comparison_table_3.csv
+CAMP,Selection,Degree,RWSE MAE step 20,0.253104,0.016812,1600.0,comparison_table_3.csv
+CAMP,Selection,PageRank,RWSE MAE step 20,0.342263,0.033814,1600.0,comparison_table_3.csv
+CAMP,Selection,k-core,RWSE MAE step 20,0.105174,0.060311,1600.0,comparison_table_3.csv
+CAMP,Selection,Betweenness,RWSE MAE step 20,0.053972,0.002789,1600.0,comparison_table_3.csv
+CAMP,Selection,Original,Common-count REE,,,,comparison_table_3.csv
+CAMP,Selection,Random,Common-count REE,0.475509,0.075297,1600.0,comparison_table_3.csv
+CAMP,Selection,Degree,Common-count REE,0.289523,0.054251,1600.0,comparison_table_3.csv
+CAMP,Selection,PageRank,Common-count REE,0.368174,0.049157,1600.0,comparison_table_3.csv
+CAMP,Selection,k-core,Common-count REE,0.22915,0.055405,1600.0,comparison_table_3.csv
+CAMP,Selection,Betweenness,Common-count REE,0.207212,0.042959,1600.0,comparison_table_3.csv
+CAMP,Selection,Original,Top-100 REE (matched graphs in supplied audit),,,,comparison_table_3.csv
+CAMP,Selection,Random,Top-100 REE (matched graphs in supplied audit),0.475509,0.075297,1600.0,comparison_table_3.csv
+CAMP,Selection,Degree,Top-100 REE (matched graphs in supplied audit),0.289523,0.054251,1600.0,comparison_table_3.csv
+CAMP,Selection,PageRank,Top-100 REE (matched graphs in supplied audit),0.368174,0.049157,1600.0,comparison_table_3.csv
+CAMP,Selection,k-core,Top-100 REE (matched graphs in supplied audit),0.22915,0.055405,1600.0,comparison_table_3.csv
+CAMP,Selection,Betweenness,Top-100 REE (matched graphs in supplied audit),0.207212,0.042959,1600.0,comparison_table_3.csv
+CAMP,Selection,Original,Hyperbolic error,,,,comparison_table_3.csv
+CAMP,Selection,Random,Hyperbolic error,2.930756,0.100706,1600.0,comparison_table_3.csv
+CAMP,Selection,Degree,Hyperbolic error,2.019641,0.063729,1600.0,comparison_table_3.csv
+CAMP,Selection,PageRank,Hyperbolic error,2.244633,0.099101,1600.0,comparison_table_3.csv
+CAMP,Selection,k-core,Hyperbolic error,1.763041,0.119934,1600.0,comparison_table_3.csv
+CAMP,Selection,Betweenness,Hyperbolic error,1.53322,0.049507,1600.0,comparison_table_3.csv
+CAMP,Selection,Original,Relative reconstruction error,,,,comparison_table_3.csv
+CAMP,Selection,Random,Relative reconstruction error,0.699466,0.015783,1600.0,comparison_table_3.csv
+CAMP,Selection,Degree,Relative reconstruction error,0.491834,0.012942,1600.0,comparison_table_3.csv
+CAMP,Selection,PageRank,Relative reconstruction error,0.51866,0.016353,1600.0,comparison_table_3.csv
+CAMP,Selection,k-core,Relative reconstruction error,0.436481,0.027072,1600.0,comparison_table_3.csv
+CAMP,Selection,Betweenness,Relative reconstruction error,0.40463,0.00698,1600.0,comparison_table_3.csv
+CAMP,Selection,Original,Feature-energy epsilon,,,,comparison_table_3.csv
+CAMP,Selection,Random,Feature-energy epsilon,0.500335,0.019063,1600.0,comparison_table_3.csv
+CAMP,Selection,Degree,Feature-energy epsilon,0.322154,0.012552,1600.0,comparison_table_3.csv
+CAMP,Selection,PageRank,Feature-energy epsilon,0.383245,0.017863,1600.0,comparison_table_3.csv
+CAMP,Selection,k-core,Feature-energy epsilon,0.260078,0.027266,1600.0,comparison_table_3.csv
+CAMP,Selection,Betweenness,Feature-energy epsilon,0.209727,0.010378,1600.0,comparison_table_3.csv

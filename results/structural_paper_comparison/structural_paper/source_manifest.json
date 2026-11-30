@@ -1,0 +1,89 @@
+{
+  "source_files": [
+    {
+      "file": "source_tables/LRGB_coarsening_comparison_table.csv",
+      "sha256": "bf52c725e14b6bd7cd3388238b069b37319102e0baf90696e2ac02ee39e8ae7a"
+    },
+    {
+      "file": "source_tables/LRGB_coarsening_manifest.json",
+      "sha256": "a45c4de7b14c558a1c58317158350988819327f541837a9471da8ca0f64d392b"
+    },
+    {
+      "file": "source_tables/LRGB_coarsening_retention.csv",
+      "sha256": "8b07e29b81203f50e2c9e1471b27df94aefe9bb18e15481afd4752dd9b5e6798"
+    },
+    {
+      "file": "source_tables/LRGB_coarsening_summary_distortion.csv",
+      "sha256": "5f592c368563b111d5083fc14469ec92ce5bc1653df374b16d2d81a0f1a48b32"
+    },
+    {
+      "file": "source_tables/LRGB_coarsening_summary_properties.csv",
+      "sha256": "d67026e8cafc24178e72be0ff35a00471150d9dfc5c720f6e761929bb0db9fa7"
+    },
+    {
+      "file": "source_tables/LRGB_spectral_manifest.json",
+      "sha256": "49599d1e8b0213fdb6ec7c8a4342276a35f3028f85499fe67cb3a603326da20d"
+    },
+    {
+      "file": "source_tables/LRGB_spectral_summary.csv",
+      "sha256": "cc8128908741585d8404ee4b93d5ccb4681657e15430d35fff870a7e5e9270d2"
+    },
+    {
+      "file": "source_tables/comparison_table.csv",
+      "sha256": "30a0cf7da1db290e497593c81c6ce236f86f1e33c742bdc1fe4566804111e34e"
+    },
+    {
+      "file": "source_tables/comparison_table_1.csv",
+      "sha256": "c712e856f91787e720daae6ab7c25d8a34ca2299dfc2c7c87e15ef413cac9fde"
+    },
+    {
+      "file": "source_tables/comparison_table_3.csv",
+      "sha256": "783fdd693d179044ac0238e200d252db06fdbcb9b542660f885b7990af7de360"
+    },
+    {
+      "file": "source_tables/comparison_table_4.csv",
+      "sha256": "0c90ab952bcd379a02cc472a866cde1b97935294746e9b024ccdbb749fde04f6"
+    },
+    {
+      "file": "source_tables/comparison_table_5.csv",
+      "sha256": "3e0d40ea2c266ad95e3d106c5ce67facbee510e01aa6e1b67cd3d53a43d7362d"
+    },
+    {
+      "file": "source_tables/comparison_table_6.csv",
+      "sha256": "22d11bf51c99d6f154c7595a7e976e2b072f3c1fdda94fe6ae960fded66c9eb3"
+    },
+    {
+      "file": "source_tables/comparison_table_7.csv",
+      "sha256": "31d866016fa9a3a7ee72119fab49899e3a272492a9b2b8de2b0dba26b2130ef1"
+    }
+  ],
+  "mapping": {
+    "comparison_table.csv": "CAMP paired coarsening",
+    "comparison_table_1.csv": "LRGB paired selection",
+    "comparison_table_3.csv": "CAMP paired selection",
+    "comparison_table_4.csv": "CAMP equal-graph corpus mixture",
+    "comparison_table_5.csv": "LRGB equal-graph corpus mixture",
+    "comparison_table_6.csv": "LRGB disjoint union",
+    "comparison_table_7.csv": "CAMP disjoint union",
+    "LRGB_coarsening_*": "LRGB broad paired audit ZIP"
+  },
+  "excluded": "abandoned per_graph_comparison_full experiment",
+  "missing": null,
+  "library_sources": {
+    "comparison_table.csv": "libfile_002f394e689881918a18949d99aac75d",
+    "comparison_table_1.csv": "libfile_05aa05c423d08191a823f3e0488478a2",
+    "comparison_table_3.csv": "libfile_79925f5fcb5c8191a46ae82f3867aaf4",
+    "comparison_table_4.csv": "libfile_b034e720e8908191bac41104f173cdaf",
+    "comparison_table_5.csv": "libfile_9d5da8ddd17881918b96f8209305604b",
+    "comparison_table_6.csv": "libfile_549e6e29eb1481919101855adfb66f10",
+    "comparison_table_7.csv": "libfile_56d35ef4a1208191b60a00f55159a895",
+    "lrgb_structure_result1.zip": "libfile_99f1f277c1148191b2c8d1cc614cc7f4",
+    "lrgb_spectral_results.zip": "libfile_cdd4e2f40f308191bd55a63216713c9c"
+  },
+  "spectral_source_check": {
+    "parent_signature_matches_broad_audit": true,
+    "manifest_status": "complete",
+    "training_graphs": 10772,
+    "manifest_records_full_training_byte_digest_verification": true
+  }
+}
